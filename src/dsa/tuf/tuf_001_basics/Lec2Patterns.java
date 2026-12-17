@@ -1,4 +1,4 @@
-package dsa.tuf_001_basics;
+package dsa.tuf.tuf_001_basics;
 
 public class Lec2Patterns {
 
